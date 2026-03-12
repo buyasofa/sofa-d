@@ -1,0 +1,12 @@
+{
+	"description": "Collection of D libraries",
+	"license": "BSL-1.0",
+	"authors": [
+		"buyasofa"
+	],
+    "importPaths": [
+        "."
+    ],
+	"copyright": "Copyright © 2026, buyasofa",
+	"name": "sofa"
+}
